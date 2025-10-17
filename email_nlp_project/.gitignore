@@ -1,0 +1,74 @@
+# =========================================
+# Python build / cache files
+# =========================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+*.manifest
+*.spec
+
+# =========================================
+# Environment / virtualenv / conda
+# =========================================
+.env
+.env.local
+.venv/
+env/
+venv/
+.conda/
+*.conda
+*.ipynb_checkpoints
+
+# =========================================
+# Logs & runtime files
+# =========================================
+*.log
+*.out
+*.tmp
+*.pid
+*.gz
+nohup.out
+
+# =========================================
+# IDE / editor specific files
+# =========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+.DS_Store
+
+# =========================================
+# System or temporary files
+# =========================================
+Thumbs.db
+desktop.ini
+
+# =========================================
+# Project-specific exclusions
+# =========================================
+# Cache folders in app/
+app/__pycache__/
+app/nlp/__pycache__/
+app/routers/__pycache__/
+app/utils/__pycache__/
+
+# Logs
+api.log
+
+# Local test or debug scripts
+test.py
+tests/
+# =========================================
+# Keep these (explicitly allowed)
+# =========================================
+!README.md
+!data/payload.json
+!app/**/*.py
+
+artifacts/

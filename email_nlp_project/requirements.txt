@@ -1,0 +1,63 @@
+annotated-types @ file:///croot/annotated-types_1709542908624/work
+anyio @ file:///home/task_175862240021031/conda-bld/anyio_1758622416828/work
+attrs==25.4.0
+brotlicffi @ file:///croot/brotlicffi_1736182461069/work
+cachetools==6.2.0
+certifi @ file:///home/task_175978570070155/conda-bld/certifi_1759786060979/work/certifi
+cffi @ file:///croot/cffi_1736182485317/work
+charset-normalizer @ file:///croot/charset-normalizer_1721748349566/work
+click @ file:///croot/click_1754477934456/work
+coverage==7.10.7
+exceptiongroup @ file:///croot/exceptiongroup_1706031385326/work
+fastapi @ file:///home/task_175710092268344/conda-bld/fastapi_1757101260171/work
+google-ai-generativelanguage==0.6.15
+google-api-core==2.26.0
+google-api-python-client==2.184.0
+google-auth==2.41.1
+google-auth-httplib2==0.2.0
+google-generativeai==0.8.5
+googleapis-common-protos==1.70.0
+grpcio==1.75.1
+grpcio-status==1.71.2
+h11 @ file:///croot/h11_1748442006460/work
+httpcore==1.0.9
+httplib2==0.31.0
+httpx==0.28.1
+idna @ file:///croot/idna_1714398848350/work
+iniconfig==2.1.0
+jsonschema==4.25.1
+jsonschema-specifications==2025.9.1
+numpy==2.2.6
+packaging==25.0
+pandas==2.3.3
+pluggy==1.6.0
+proto-plus==1.26.1
+protobuf==5.29.5
+pyasn1==0.6.1
+pyasn1_modules==0.4.2
+pycparser @ file:///home/task_175749556993857/conda-bld/pycparser_1757496041120/work
+pydantic @ file:///home/task_175873696135138/conda-bld/pydantic_1758737010063/work
+pydantic_core @ file:///croot/pydantic-core_1750754736071/work
+Pygments==2.19.2
+pyparsing==3.2.5
+PySocks @ file:///home/builder/ci_310/pysocks_1640793678128/work
+pytest==8.4.2
+pytest-cov==7.0.0
+python-dateutil==2.9.0.post0
+python-dotenv @ file:///croot/python-dotenv_1745610241282/work
+pytz==2025.2
+referencing==0.36.2
+requests @ file:///croot/requests_1756709366904/work
+rpds-py==0.27.1
+rsa==4.9.1
+six==1.17.0
+sniffio @ file:///croot/sniffio_1705431295498/work
+starlette @ file:///home/task_175691046219823/conda-bld/starlette-recipe_1756910682249/work
+tomli==2.3.0
+tqdm==4.67.1
+typing-inspection @ file:///croot/typing-inspection_1746023470701/work
+typing_extensions @ file:///croot/typing_extensions_1756280817316/work
+tzdata==2025.2
+uritemplate==4.2.0
+urllib3 @ file:///croot/urllib3_1750775463400/work
+uvicorn @ file:///croot/uvicorn-split_1751615730076/work
